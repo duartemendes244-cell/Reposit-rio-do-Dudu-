@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Eleições Presidenciais de Portugal 2026</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="container nav">
+        <div class="brand">Portugal 2026</div>
+        <ul class="nav-links">
+          <li><a href="#contexto">Contexto</a></li>
+          <li><a href="#calendario">Calendário</a></li>
+          <li><a href="#candidaturas">Candidaturas</a></li>
+          <li><a href="#participar">Participar</a></li>
+        </ul>
+      </nav>
+      <div class="container hero-content">
+        <div>
+          <p class="eyebrow">Eleições Presidenciais</p>
+          <h1>Portugal escolhe o próximo Presidente em 2026</h1>
+          <p class="lead">
+            Um espaço informativo para acompanhar datas, regras e formas de
+            participação nas próximas eleições presidenciais.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#calendario">Ver calendário</a>
+            <a class="button ghost" href="#participar">Como votar</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h2>Resumo rápido</h2>
+          <ul>
+            <li><strong>Mandato atual:</strong> 2021–2026</li>
+            <li><strong>Eleição:</strong> sufrágio universal</li>
+            <li><strong>Possível 2.ª volta:</strong> se ninguém tiver maioria absoluta</li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="contexto" class="section">
+        <div class="container grid">
+          <div>
+            <h2>O que está em jogo</h2>
+            <p>
+              O Presidente da República representa a unidade do Estado,
+              promulga leis e pode vetar diplomas, dissolver a Assembleia da
+              República e convocar eleições. Em 2026, Portugal volta às urnas
+              para escolher quem ocupará Belém nos próximos cinco anos.
+            </p>
+          </div>
+          <div class="highlight">
+            <h3>Funções principais</h3>
+            <ul>
+              <li>Comandante Supremo das Forças Armadas</li>
+              <li>Nomeia o Primeiro-Ministro e o Governo</li>
+              <li>Garante o regular funcionamento das instituições</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="calendario" class="section alt">
+        <div class="container">
+          <h2>Calendário indicativo</h2>
+          <div class="timeline">
+            <article>
+              <h3>Outono de 2025</h3>
+              <p>Debate público, anúncios de pré-candidaturas e recolha de apoios.</p>
+            </article>
+            <article>
+              <h3>Início de 2026</h3>
+              <p>Entrega formal das candidaturas e validação pelo Tribunal Constitucional.</p>
+            </article>
+            <article>
+              <h3>Janeiro de 2026</h3>
+              <p>Campanha oficial e debates entre candidaturas.</p>
+            </article>
+            <article>
+              <h3>Final de janeiro / início de fevereiro</h3>
+              <p>Primeira volta. Se necessário, segunda volta duas semanas depois.</p>
+            </article>
+          </div>
+          <p class="note">
+            As datas exatas são definidas por decreto do Presidente da República
+            e publicadas em Diário da República.
+          </p>
+        </div>
+      </section>
+
+      <section id="candidaturas" class="section">
+        <div class="container">
+          <h2>Candidaturas e temas em destaque</h2>
+          <p class="lead">
+            Esta página não antecipa resultados nem lista candidaturas oficiais.
+            À medida que forem confirmadas, a informação deverá ser atualizada
+            com base em fontes públicas.
+          </p>
+          <div class="cards">
+            <article class="card">
+              <h3>Economia e custo de vida</h3>
+              <p>
+                Discussão sobre salários, inflação, habitação e sustentabilidade
+                das contas públicas.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Saúde e serviços públicos</h3>
+              <p>
+                Acesso a cuidados, reforço do SNS e investimento em educação e
+                ciência.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Transição climática</h3>
+              <p>
+                Energia renovável, mobilidade sustentável e proteção do território.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Coesão social</h3>
+              <p>
+                Combate às desigualdades, envelhecimento e políticas de inclusão.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="participar" class="section alt">
+        <div class="container grid">
+          <div>
+            <h2>Como participar</h2>
+            <ol class="steps">
+              <li>Confirma a tua inscrição no recenseamento eleitoral.</li>
+              <li>Consulta o local de voto com antecedência.</li>
+              <li>Leva o documento de identificação válido no dia da eleição.</li>
+              <li>Se estiveres no estrangeiro, verifica as regras de voto postal ou presencial.</li>
+            </ol>
+          </div>
+          <div class="cta">
+            <h3>Recebe lembretes</h3>
+            <p>
+              Inscreve-te para receber atualizações sobre datas e documentos
+              necessários.
+            </p>
+            <form class="form" id="signup-form">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="nome@exemplo.pt"
+                required
+                aria-describedby="email-help"
+              />
+              <p class="fine-print" id="email-help">
+                Usa um email válido para receber lembretes.
+              </p>
+              <button type="submit">Quero acompanhar</button>
+              <p class="form-status" role="status" aria-live="polite"></p>
+              <p class="fine-print">*Simulação. Sem recolha de dados reais.</p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>
+          Conteúdo informativo e educativo. Consulta sempre fontes oficiais
+          como a Comissão Nacional de Eleições.
+        </p>
+      </div>
+    </footer>
+    <script src="script.js" defer></script>
+  </body>
+</html>
